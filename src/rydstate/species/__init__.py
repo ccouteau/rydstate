@@ -1,4 +1,5 @@
 from rydstate.species import (
+    calcium,
     cesium,
     hydrogen,
     lithium,
@@ -38,6 +39,7 @@ __all__ = [
     "PotentialMarinescu1994",
     "ScaledOffDiagonalModel",
     "TrivialModel",
+    "calcium",
     "cesium",
     "get_all_subclasses",
     "get_element_properties",
