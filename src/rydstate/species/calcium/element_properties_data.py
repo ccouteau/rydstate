@@ -8,7 +8,7 @@ class _ElementPropertiesCalciumAbstract(ElementProperties, ABC):
     Z = 20
     number_valence_electrons = 2
     ground_state_shell = (4, 0)
-    additional_allowed_shells: ClassVar = [(3, 2), (4, 3)]
+    additional_allowed_shells: ClassVar = [(3, 2)] # same as for strontium
     core_electron_configuration = "4s"
 
 

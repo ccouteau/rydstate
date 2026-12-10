@@ -327,7 +327,7 @@ class PotentialFei2009(Potential):
     model_potential_parameter_fei_2009: ClassVar[tuple[float, float, float, float]]
     """Parameters (delta, alpha, beta, gamma) for the four-parameter potential used in the model potential."""
     reference: ClassVar[str] = (
-        "Y. Fei et al., Chinese Phys. B 18 4234 (2009), https://iopscience.iop.org/article/10.1088/1674-1056/18/10/025"
+        "Y. Fei et al., Chinese Phys. B 18 4234 (2009), https://cpb.iphy.ac.cn/article/pdf/preview/10.1088/1674-1056/18/10/025"
     )
 
     def calc_model_potential(self, x: XType) -> XType:

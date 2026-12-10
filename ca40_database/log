@@ -1,0 +1,6 @@
+INFO: Start creating mqdt database for Ca40
+INFO: nu-range=(0, 90.0)
+INFO: f_tot-range=None
+INFO: l_r-range=None
+INFO: max_delta_nu=inf, all_nu_up_to=inf
+INFO: rydstate.__version__=0.14.0
